@@ -1,0 +1,27 @@
+{
+  "name": "ホウカゴジカン｜放課後の時間の使い方を円グラフで",
+  "short_name": "ホウカゴジカン",
+  "description": "記録：16時〜23時（はじめと終わりは変えられる）を15分ずつのマスにして、やったこと（部活・塾・習い事・勉強・宿題・読書・スマホ/ゲーム・動画/テレビ・家の手伝い・食事/おふろ・遊び/友だち・休けい・その他）の色でなぞってぬります。休日は",
+  "id": "/houkago-jikan/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ea580c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
